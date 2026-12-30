@@ -10,6 +10,9 @@ import HowItWorksPage from "./pages/HowItWorksPage";
 import PrivacyPage from "./pages/PrivacyPage";
 import TermsPage from "./pages/TermsPage";
 import DeleteAccountPage from "./pages/DeleteAccountPage";
+import ChatWidget from "./components/ChatWidget";
+
+
 
 function ScrollManager() {
   const { pathname, hash } = useLocation();
@@ -38,6 +41,7 @@ export default function App() {
         <Route path="/hapus-akun" element={<DeleteAccountPage />} />
       </Routes>
       <Footer />
+      <ChatWidget />
     </BrowserRouter>
   );
 }

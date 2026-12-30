@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { ArrowRight, Menu, X } from "lucide-react";
-import logo from "../assets/logo.png";
+import logo from "../assets/Logo.png";
 
 const links = [
   { label: "Beranda", to: "/" },
